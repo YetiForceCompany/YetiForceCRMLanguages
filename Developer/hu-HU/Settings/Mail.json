@@ -57,6 +57,7 @@
     "FL_SCANNER_EMAIL_EXCEPTIONS": "E-mails",
     "LBL_SCANNER_EMAIL_EXCEPTIONS_DESC": "Global list of e-mail addresses omitted from mail scanner actions.",
     "FL_SCANNER_DOMAIN_EXCEPTIONS": "Domains",
-    "LBL_SCANNER_DOMAIN_EXCEPTIONS_DESC": "Global list of domains omitted from mail scanner actions."
+    "LBL_SCANNER_DOMAIN_EXCEPTIONS_DESC": "Global list of domains omitted from mail scanner actions.",
+    "LBL_SCANNER_EXCEPTIONS_ALERT": "Emails skipped by the mail scanner by default:\n- no email address in the `TO` field\n- email addresses in the `FROM` field exceed 255 characters"
   }
 }

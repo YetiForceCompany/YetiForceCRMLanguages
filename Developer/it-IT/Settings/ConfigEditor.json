@@ -32,7 +32,9 @@
     "LBL_FACEBOOK": "URL Facebook",
     "LBL_LINKEDIN": "URL Linkedin",
     "LBL_BRAND_DATA": "Dati del marchio",
-    "LBL_BRAND_DATA_INFO": "Blocco utilizzato quando YetiForce Branding è acquistato che consente d'inserire dati personalizzati visibili nel piè di pagina."
+    "LBL_BRAND_DATA_INFO": "Blocco utilizzato quando YetiForce Branding è acquistato che consente d'inserire dati personalizzati visibili nel piè di pagina.",
+    "LBL_INACTIVE_USER_SEARCH": "Allowed to search by inactive user on record list quicksearch filters",
+    "LBL_AJAX_MAX_LOAD": "Limit number of loaded results when searching by AJAX"
   },
   "js": {
     "JS_CONFIGURATION_DETAILS_SAVED": "Impostazioni configurazione salvate",

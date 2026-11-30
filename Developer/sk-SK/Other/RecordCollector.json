@@ -31,18 +31,18 @@
     "LBL_FR_ENTERPRISE_GOUV": "Data Gouv [Fr]",
     "LBL_FR_ENTERPRISE_GOUV_DESC": "Prebrať údaje o francúzskych spoločnostiach z INSEE (Institut National de la Statistique et des Études Économiques)",
     "LBL_BR_RECITA_WS_CNPJ": "Receita WS CNPJ [BR]",
-    "LBL_BR_RECITA_WS_CNPJ_DESC": "Fetch data on Brazilian companies from the database of the Federal Tax Office of Brazil (Cadastro Nacional de Pessoas Jurídicas) provided by Receita WS",
+    "LBL_BR_RECITA_WS_CNPJ_DESC": "Získavanie údajov o brazílskych spoločnostiach z databázy Cadastro Nacional de Pessoas Jurídicas poskytuje služba Receita WS.",
     "LBL_BR_RECITA_WS_CNPJ_NUMBER": "CNPJ",
-    "LBL_BR_RECITA_WS_CNPJ_ERROR": "The query limit has been exceeded. Wait one minute.",
+    "LBL_BR_RECITA_WS_CNPJ_ERROR": "Limit dopytov bol prekročený. Počkajte jednu minútu.",
     "LBL_NO_BRREG_ENHETSREGISTERET": "Brreg Enhetsregisteret [NO]",
     "LBL_NO_BRREG_ENHETSREGISTERET_DESC": "Prebrať údaje o nórskych spoločnostiach z centrálnej databázy Brønnøysund (The Brønnøysund Register Centre)",
-    "LBL_NO_BRREG_ENHETSREGISTERET_400": "Organization number must be a number with exactly 9 digits.",
+    "LBL_NO_BRREG_ENHETSREGISTERET_400": "Číslo spoločnosti musí obsahovať práve 9 číslic.",
     "LBL_DK_CVR": "Danish CVR [DK]",
     "LBL_DK_CVR_DESC": "Prebrať údaje o dánskych a nórskych spoločnostiach prostredníctvom CVR API z dánskeho centrálneho obchodného registra (CVR)",
     "LBL_UA_YOU_CONTROL": "YouControl [UA]",
     "LBL_UA_YOU_CONTROL_DESC": "Prabrať údaje o ukrajinských spoločnostiach z databázy YouControl, ktorú poskytuje YouScore API",
     "LBL_CH_ZEFIX": "Swiss Zefix [CH]",
     "LBL_CH_ZEFIX_DESC": "Prabrať údaje o švajčiarskych spoločnostiach zo švajčiarskeho centrálneho indexu obchodných názvov (Zentraler Firmenindex)",
-    "LBL_COMPANY_NOT_FOUND": "Company not found"
+    "LBL_COMPANY_NOT_FOUND": "Spoločnosť sa nenašla"
   }
 }

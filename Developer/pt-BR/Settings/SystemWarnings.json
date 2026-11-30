@@ -59,6 +59,8 @@
     "LBL_CHECK_ERROR_MAIL_DESC": "Erros %s detectados durante o envio de e-mails nas últimas 24 horas. Por favor, verifique suas credenciais SMTP. ",
     "Mail": "E-mail",
     "LBL_CHECK_COMARCH_INTEGRATION_LOG": "Integração com Comarch - Verificação de erro",
-    "LBL_CHECK_COMARCH_INTEGRATION_LOG_DESC": "A integração da Comarca sofreu os seguintes erros nas últimas 24 horas:"
+    "LBL_CHECK_COMARCH_INTEGRATION_LOG_DESC": "A integração da Comarca sofreu os seguintes erros nas últimas 24 horas:",
+    "LBL_INSTALL_FILES": "Installation files",
+    "LBL_INSTALL_FILES_DESC": "The system contains installation files that should not remain on the server after installation.\nEnsure that the 'install' directory is removed from the server."
   }
 }

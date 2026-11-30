@@ -32,7 +32,9 @@
     "LBL_FACEBOOK": "URL Facebook",
     "LBL_LINKEDIN": "URL LinkedIn",
     "LBL_BRAND_DATA": "Date marcă",
-    "LBL_BRAND_DATA_INFO": "Un bloc folosit când ați cumpărat YetiForce Branding și care iți permite să introduci date personalizate vizibile în subsol."
+    "LBL_BRAND_DATA_INFO": "Un bloc folosit când ați cumpărat YetiForce Branding și care iți permite să introduci date personalizate vizibile în subsol.",
+    "LBL_INACTIVE_USER_SEARCH": "Allowed to search by inactive user on record list quicksearch filters",
+    "LBL_AJAX_MAX_LOAD": "Limit number of loaded results when searching by AJAX"
   },
   "js": {
     "JS_CONFIGURATION_DETAILS_SAVED": "Detalii configurație salvate",

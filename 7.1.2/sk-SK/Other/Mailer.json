@@ -5,7 +5,7 @@
     "LBL_DEFAULT_IN_BROWSER": "Base (predvolené v prehliadači)",
     "LBL_GENESYS_WDE": "Genesys WDE od Whirly",
     "LBL_INTERNAL_CLIENT": "Interný klient (Roundcube)",
-    "ERR_MAIL_ACCOUNT_NOT_ACTIVE": "There is no active e-mail account.",
-    "ERR_NO_SMTP_CONFIGURATION": "No configuration."
+    "ERR_MAIL_ACCOUNT_NOT_ACTIVE": "Neexistuje žiadny aktívny e-mailový účet.",
+    "ERR_NO_SMTP_CONFIGURATION": "Žiadna konfigurácia."
   }
 }

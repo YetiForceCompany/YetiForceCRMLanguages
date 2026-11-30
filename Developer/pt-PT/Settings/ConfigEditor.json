@@ -32,7 +32,9 @@
     "LBL_FACEBOOK": "URL do Facebook",
     "LBL_LINKEDIN": "URL do LinkedIn",
     "LBL_BRAND_DATA": "Dados da marca",
-    "LBL_BRAND_DATA_INFO": "Bloco usado quando comprar o add-on \"YetiForce Branding\" que permite que inserir dados personalizados visíveis no rodapé."
+    "LBL_BRAND_DATA_INFO": "Bloco usado quando comprar o add-on \"YetiForce Branding\" que permite que inserir dados personalizados visíveis no rodapé.",
+    "LBL_INACTIVE_USER_SEARCH": "Allowed to search by inactive user on record list quicksearch filters",
+    "LBL_AJAX_MAX_LOAD": "Limit number of loaded results when searching by AJAX"
   },
   "js": {
     "JS_CONFIGURATION_DETAILS_SAVED": "Configuration details saved",

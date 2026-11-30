@@ -57,6 +57,7 @@
     "FL_SCANNER_EMAIL_EXCEPTIONS": "Emailovi",
     "LBL_SCANNER_EMAIL_EXCEPTIONS_DESC": "Globalni popis adresa e-pošte izostavljenih iz radnji skenera pošte.",
     "FL_SCANNER_DOMAIN_EXCEPTIONS": "Domene",
-    "LBL_SCANNER_DOMAIN_EXCEPTIONS_DESC": "Globalna lista domena izostavljenih iz akcija skenera pošte."
+    "LBL_SCANNER_DOMAIN_EXCEPTIONS_DESC": "Globalna lista domena izostavljenih iz akcija skenera pošte.",
+    "LBL_SCANNER_EXCEPTIONS_ALERT": "Emails skipped by the mail scanner by default:\n- no email address in the `TO` field\n- email addresses in the `FROM` field exceed 255 characters"
   }
 }

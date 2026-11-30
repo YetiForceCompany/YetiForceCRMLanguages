@@ -32,7 +32,9 @@
     "LBL_FACEBOOK": "Adres URL - Facebook",
     "LBL_LINKEDIN": "Adres URL - LinkedIn",
     "LBL_BRAND_DATA": "Dane brandingu",
-    "LBL_BRAND_DATA_INFO": "Blok używany gdy zakupiony został dodatek YetiForce Branding, pozwala na wprowadzenie własnych danych widocznych w stopce."
+    "LBL_BRAND_DATA_INFO": "Blok używany gdy zakupiony został dodatek YetiForce Branding, pozwala na wprowadzenie własnych danych widocznych w stopce.",
+    "LBL_INACTIVE_USER_SEARCH": "Allowed to search by inactive user on record list quicksearch filters",
+    "LBL_AJAX_MAX_LOAD": "Limit number of loaded results when searching by AJAX"
   },
   "js": {
     "JS_CONFIGURATION_DETAILS_SAVED": "Szczegóły konfiguracji zostały zapisane",
