@@ -1,0 +1,29 @@
+{
+  "php": {
+    "Faq": "FAQ",
+    "SINGLE_Faq": "FAQ",
+    "Draft": "Koncept",
+    "FL_SUBJECT": "Predmet",
+    "FL_CONTENT": "Obsah",
+    "FL_CATEGORY": "Kategória",
+    "FL_ACCOUNT": "Účet",
+    "FL_VIEWS": "Zobraziť",
+    "PLL_PAGE": "Stránka",
+    "PLL_PRESENTATION": "Prezentácia",
+    "LBL_VIEW_KNOWLEDGE_BASE": "Znalostná báza",
+    "LBL_PREVIOUS": "Predchádzajúce",
+    "LBL_NEXT": "Ďalej",
+    "FL_STATUS": "Stav",
+    "LBL_ARTICLE": "Článok",
+    "FL_FEATURED": "Odporúčaný",
+    "LBL_RELATED_FAQ": "Súvisiace záznamy",
+    "FL_INTRODUCTION": "Úvod",
+    "Faq No": "FAQ number",
+    "General": "Všeobecný",
+    "LBL_FAQ_INFORMATION": "FAQ information",
+    "LBL_RECORDS_LIST": "FAQs list",
+    "Obsolete": "Neaktuálny",
+    "Published": "Zverejnené",
+    "Question": "Otázka"
+  }
+}

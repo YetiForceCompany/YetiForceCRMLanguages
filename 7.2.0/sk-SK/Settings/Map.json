@@ -1,0 +1,41 @@
+{
+	"php": {
+		"Map": "Mapa",
+		"LBL_MAP": "Mapa",
+		"LBL_MAP_DESCRIPTION": "",
+		"LBL_TILE_LAYER": "Dlaždicová vrstva",
+		"LBL_TILE_LAYER_INFO": "Vyberte server, z ktorého chcete sťahovať dlaždicové vrstvy pre mapy v systéme. Každý server ponúka iný vzhľad mapy, môžete si pridať aj svoj vlastný alebo verejný server, no dbajte pritom na limity a licenčné obmedzenia.",
+		"LBL_PROVIDER_NAME": "Názov poskytovateľa",
+		"LBL_API_URL": "API URL poskytovateľa",
+		"LBL_DRIVER": "Ovládač",
+		"LBL_COORDINATES": "Súradnice",
+		"LBL_COORDINATES_INFO": "Vyberte server, ktorý sa má použiť na sťahovanie geografických súradníc, Cron bude aktualizovať súradnice pre polia s adresou. Venujte pozornosť limitom poskytovateľov, pretože systém bude na servery často odosielať požiadavky. Pamätajte, že bezplatné servery majú prísne limity a zdieľate s nimi svoje údaje, preto vždy vyberajte dôveryhodné servery.",
+		"LBL_PROVIDER_ACTIVE": "Aktívny",
+		"LBL_ROUTING": "Plánovanie trasy",
+		"LBL_ROUTING_INFO": "Vyberte server, ktorý sa má použiť na plánovanie trasy pre vozidlá, systém poskytne súradnice bodov, pre ktoré chcete naplánovať trasu.",
+		"LBL_PROVIDER_ACTIONS": "Akcie",
+		"LBL_PROVIDER_CONFIG": "Konfigurácia poskytovateľa",
+		"LBL_PROVIDER_WEBPAGE": "WWW",
+		"LBL_API_KEY": "API kľúč",
+		"LBL_TRAVEL_MODE": "Cestovateľský mód",
+		"LBL_ROUTING_PREFERENCE": "Preferencia vyznačenia trás",
+		"LBL_PROFILE": "Profil",
+		"LBL_DOCUMENTATION": "Dokumentácia",
+		"LBL_COORDINATES_GOOGLE_GEOCODING": "Google Geocoding API",
+		"LBL_COORDINATES_GRAPH_HOPPER": "GraphHopper",
+		"LBL_COORDINATES_NOMINATIM": "Nominatim",
+		"LBL_COORDINATES_OPEN_CAGE": "OpenCage Geocoding",
+		"LBL_ROUTING_GOOGLE_ROUTES": "Google Routes API",
+		"LBL_ROUTING_GRAPH_HOPPER": "GraphHopper",
+		"LBL_ROUTING_OSRM": "OSRM - Open Source Routing Machine",
+		"LBL_ROUTING_YOURS": "Vaše",
+		"LBL_TILE_LAYER_ESRI_WORLDIMAGERY": "Esri WorldImagery",
+		"LBL_TILE_LAYER_ESRI_WORLDTOPOMAP": "Esri WorldTopoMap",
+		"LBL_TILE_LAYER_GOOGLE_MAPS": "Google Mapy",
+		"LBL_TILE_LAYER_OSM_DEFAULT": "Predvolené OpenStreetMap",
+		"LBL_TILE_LAYER_OSM_HOT": "OpenStreetMap HOT"
+	},
+	"js": {
+		"JS_ERROR_VALIDATION": "Nesprávny API kľúč. Povolené znaky: a-z A-Z 0-9 , . _ = + - a medzery"
+	}
+}

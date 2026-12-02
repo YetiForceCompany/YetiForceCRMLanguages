@@ -1,0 +1,10 @@
+{
+  "php": {
+    "Payments": "Platby",
+    "LBL_RIGHT_CLICK_COPY": "Kliknite pravým tlačidlom myši a kopírujte"
+  },
+  "js": {
+    "JS_DELETED_SUCCESSFULLY": "Úspešne vymazané",
+    "JS_SAVED_SUCCESSFULLY": "Úspešne uložené"
+  }
+}
