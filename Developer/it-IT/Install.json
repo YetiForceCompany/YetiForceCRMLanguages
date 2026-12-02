@@ -130,7 +130,9 @@
     "LBL_SHOW_MORE": "Ulteriori informazioni sul prodotto",
     "LBL_NO_NO_DATA_IN_SESSION": "Errore generando i file di configurazione, nessun dato nella sessione",
     "LBL_BUSINESS_PROFILE": "Specifica il tuo profilo aziendale",
-    "LBL_STEP_MODULE_PACKAGES_DESCRIPTION": "Specificando il profilo della tua azienda, ci aiuti ad adattare l'applicazione alle tue esigenze individuali.\nSeleziona uno o più profili per abilitare funzionalità e moduli utili. Potrai gestirli in seguito, nelle impostazioni dell'applicazione."
+    "LBL_STEP_MODULE_PACKAGES_DESCRIPTION": "Specificando il profilo della tua azienda, ci aiuti ad adattare l'applicazione alle tue esigenze individuali.\nSeleziona uno o più profili per abilitare funzionalità e moduli utili. Potrai gestirli in seguito, nelle impostazioni dell'applicazione.",
+    "ERR_INSTALL_LOCK_FILE_OPEN_FAILED": "The installation could not be started. Please contact your administrator.\nThe installer lock file could not be opened or created. Check that the directory exists and that the PHP process has sufficient permissions. Path: %s",
+    "ERR_INSTALL_LOCK_BUSY": "Another installation is already in progress. If you started the installation, it may already be open in another browser tab. Close any related tabs, wait a few minutes, and try again."
   },
   "js": {
     "JS_ALL": "Tutti",

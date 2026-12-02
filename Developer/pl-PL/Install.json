@@ -130,7 +130,9 @@
     "LBL_SHOW_MORE": "Więcej informacji o produkcie",
     "LBL_NO_NO_DATA_IN_SESSION": "Błąd podczas generowania plików konfiguracyjnych, brak danych w sesji",
     "LBL_BUSINESS_PROFILE": "Określ swój profil firmowy",
-    "LBL_STEP_MODULE_PACKAGES_DESCRIPTION": "Określając profil Twojej firmy, pomagasz nam dostosować aplikację do indywidualnych potrzeb. Wybierz jeden lub więcej profili, aby włączyć użyteczne funkcje i moduły. Będziesz mógł zarządzać nimi później w ustawieniach aplikacji."
+    "LBL_STEP_MODULE_PACKAGES_DESCRIPTION": "Określając profil Twojej firmy, pomagasz nam dostosować aplikację do indywidualnych potrzeb. Wybierz jeden lub więcej profili, aby włączyć użyteczne funkcje i moduły. Będziesz mógł zarządzać nimi później w ustawieniach aplikacji.",
+    "ERR_INSTALL_LOCK_FILE_OPEN_FAILED": "Nie można rozpocząć instalacji. Skontaktuj się z administratorem.\nNie można otworzyć ani utworzyć pliku blokady instalatora. Sprawdź, czy katalog istnieje i czy proces PHP ma wystarczające uprawnienia. Ścieżka: %s",
+    "ERR_INSTALL_LOCK_BUSY": "Inna instalacja jest już w toku. Jeśli uruchomiłeś instalację, może być już otwarta w innej karcie przeglądarki. Zamknij wszystkie powiązane karty, odczekaj kilka minut i spróbuj ponownie."
   },
   "js": {
     "JS_ALL": "Wszystkie",

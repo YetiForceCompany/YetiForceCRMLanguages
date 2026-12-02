@@ -130,7 +130,9 @@
     "LBL_SHOW_MORE": "Informații suplimentare despre produs",
     "LBL_NO_NO_DATA_IN_SESSION": "Eroare la generarea fișierelor de configurare, nu există date în sesiune",
     "LBL_BUSINESS_PROFILE": "Specificați profilul de afaceri",
-    "LBL_STEP_MODULE_PACKAGES_DESCRIPTION": "Prin specificarea profilului companiei dumneavoastră, ne ajutați să adaptăm aplicația la nevoile dumneavoastră individuale. Selectați unul sau mai multe profiluri pentru a activa caracteristici utile și module. Veți putea să le gestionați mai târziu în setările aplicației."
+    "LBL_STEP_MODULE_PACKAGES_DESCRIPTION": "Prin specificarea profilului companiei dumneavoastră, ne ajutați să adaptăm aplicația la nevoile dumneavoastră individuale. Selectați unul sau mai multe profiluri pentru a activa caracteristici utile și module. Veți putea să le gestionați mai târziu în setările aplicației.",
+    "ERR_INSTALL_LOCK_FILE_OPEN_FAILED": "The installation could not be started. Please contact your administrator.\nThe installer lock file could not be opened or created. Check that the directory exists and that the PHP process has sufficient permissions. Path: %s",
+    "ERR_INSTALL_LOCK_BUSY": "Another installation is already in progress. If you started the installation, it may already be open in another browser tab. Close any related tabs, wait a few minutes, and try again."
   },
   "js": {
     "JS_ALL": "Toate",
